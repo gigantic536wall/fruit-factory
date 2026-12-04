@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dce8eee27e0b08c45b0922ae6bd2eeae, type: 3}
+  m_Name: WormConfig
+  m_EditorClassIdentifier: FruitFactory.Gameplay::FruitFactory.Gameplay.Data.WormConfig
+  bands:
+  - fromLevel: 1
+    spawnChance: 0
+    doubleChance: 0
+    eatMoves: 3
+    maxOnBoard: 1
+  - fromLevel: 8
+    spawnChance: 0.12
+    doubleChance: 0
+    eatMoves: 3
+    maxOnBoard: 1
+  - fromLevel: 16
+    spawnChance: 0.15
+    doubleChance: 0.2
+    eatMoves: 3
+    maxOnBoard: 2
+  - fromLevel: 26
+    spawnChance: 0.17
+    doubleChance: 0.3
+    eatMoves: 2
+    maxOnBoard: 2
+  - fromLevel: 36
+    spawnChance: 0.19
+    doubleChance: 0.35
+    eatMoves: 2
+    maxOnBoard: 3
+  hardChanceMultiplier: 1.5

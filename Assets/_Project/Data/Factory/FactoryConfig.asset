@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1b4decb05858f4aac8e97ee7815b40, type: 3}
+  m_Name: FactoryConfig
+  m_EditorClassIdentifier: FruitFactory.Gameplay::FruitFactory.Gameplay.Data.FactoryConfig
+  stations:
+  - {fileID: 11400000, guid: c5cb097554fa6c349b694e089c9fca02, type: 2}
+  - {fileID: 11400000, guid: e3b766b953344bc4f868a35768236028, type: 2}
+  - {fileID: 11400000, guid: 317e11e3026ed7f4a94e5fe6c5a0dab9, type: 2}
+  - {fileID: 11400000, guid: edbe6e79abc34344a9dbc29c9bacee49, type: 2}
+  - {fileID: 11400000, guid: 6a2c8e4f1b3d4f5a9c7e1b3d5f7a9c2e, type: 2}
+  prices: 320000007800000018010000e0010000bc02000078050000a40600006c07000060090000b80b0000800c0000480d0000100e0000d80e0000a00f0000i

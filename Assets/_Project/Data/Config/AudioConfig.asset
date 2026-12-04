@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c4e2a7b1d3f4a5b8e6c0d2f4a6b8c1e, type: 3}
+  m_Name: AudioConfig
+  m_EditorClassIdentifier: 
+  music: {fileID: 8300000, guid: c273f2fd2c69d024986c657812717c3a, type: 3}
+  musicVolume: 0.35
+  sfxVolume: 0.8
+  sfxVoices: 8
+  mergeSemitonesPerLevel: 1
+  crate: {fileID: 8300000, guid: ba67027956db57d4a8be479ae73b5d86, type: 3}
+  spawn: {fileID: 8300000, guid: ecd84011cc0d78447ae9ec367af732b0, type: 3}
+  merge: {fileID: 8300000, guid: 34d551c5d4dbec94d83600dbbde7d4c5, type: 3}
+  topMerge: {fileID: 8300000, guid: f43e4d5fe128c6f4fb023503d880f06b, type: 3}
+  deliver: {fileID: 8300000, guid: d8ea91f3c3e2f5749b71b5b9eeca5a6a, type: 3}
+  coin: {fileID: 8300000, guid: e1d1b151e78ac2447bafe70369353010, type: 3}
+  win: {fileID: 8300000, guid: 4f1a8d1272f138740a1e92fa59ba219d, type: 3}
+  lose: {fileID: 8300000, guid: f5c84e2c074fde445a2111355f961301, type: 3}
+  click: {fileID: 8300000, guid: e1252145784b89049ac0bf1e678c2006, type: 3}
+  upgrade: {fileID: 8300000, guid: afd24370b9cb0824b9788bf9ded56ae0, type: 3}
+  newFruit: {fileID: 8300000, guid: a970bc5d48b14724e9d8bfdc0a4539d3, type: 3}
+  deny: {fileID: 8300000, guid: e936ffb3922e49247989e92a460e3e6b, type: 3}

@@ -1,0 +1,14 @@
+{
+    "name": "FruitFactory.Gameplay",
+    "rootNamespace": "FruitFactory.Gameplay",
+    "references": ["FruitFactory.Core", "Unity.TextMeshPro"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c51eb5100d6b7b64c98bb48ad6ec3030, type: 3}
+  m_Name: Station_Juice
+  m_EditorClassIdentifier: FruitFactory.Gameplay::FruitFactory.Gameplay.Data.StationData
+  id: juice
+  nameKey: station.juice
+  sprites:
+  - {fileID: 21300000, guid: f851cb239e261ed4498aedd5e774ec5f, type: 3}
+  - {fileID: 21300000, guid: 44d511a71738035449428a57d0f0bbed, type: 3}
+  - {fileID: 21300000, guid: 44d511a71738035449428a57d0f0bbed, type: 3}
+  - {fileID: 21300000, guid: 44d511a71738035449428a57d0f0bbed, type: 3}
+  tiers:
+  - effects:
+    - kind: 3
+      value: 1
+  - effects:
+    - kind: 3
+      value: 2
+  - effects:
+    - kind: 3
+      value: 3

@@ -1,0 +1,14 @@
+{
+    "name": "FruitFactory.App",
+    "rootNamespace": "FruitFactory.App",
+    "references": ["FruitFactory.Core", "FruitFactory.Gameplay", "FruitFactory.UI", "FruitFactory.Platform"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

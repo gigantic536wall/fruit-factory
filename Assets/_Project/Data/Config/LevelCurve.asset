@@ -1,0 +1,332 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02779121ebb91b24283d4b1bbb03c722, type: 3}
+  m_Name: LevelCurve
+  m_EditorClassIdentifier: FruitFactory.Gameplay::FruitFactory.Gameplay.Data.LevelCurve
+  bands:
+  - fromLevel: 1
+    baseLevel: 1
+    orderMinLevel: 3
+    orderMaxLevel: 4
+  - fromLevel: 6
+    baseLevel: 1
+    orderMinLevel: 3
+    orderMaxLevel: 5
+  - fromLevel: 16
+    baseLevel: 2
+    orderMinLevel: 4
+    orderMaxLevel: 6
+  - fromLevel: 36
+    baseLevel: 3
+    orderMinLevel: 5
+    orderMaxLevel: 7
+  rows:
+  - moves: 11
+    orders: 2
+    boxes: 0
+    startFruits: 3
+    hard: 0
+  - moves: 11
+    orders: 2
+    boxes: 0
+    startFruits: 3
+    hard: 0
+  - moves: 14
+    orders: 3
+    boxes: 0
+    startFruits: 3
+    hard: 0
+  - moves: 18
+    orders: 4
+    boxes: 0
+    startFruits: 3
+    hard: 0
+  - moves: 16
+    orders: 4
+    boxes: 0
+    startFruits: 3
+    hard: 0
+  - moves: 28
+    orders: 4
+    boxes: 2
+    startFruits: 5
+    hard: 0
+  - moves: 28
+    orders: 4
+    boxes: 2
+    startFruits: 5
+    hard: 0
+  - moves: 27
+    orders: 4
+    boxes: 2
+    startFruits: 5
+    hard: 0
+  - moves: 34
+    orders: 4
+    boxes: 2
+    startFruits: 5
+    hard: 0
+  - moves: 29
+    orders: 4
+    boxes: 2
+    startFruits: 5
+    hard: 1
+  - moves: 40
+    orders: 5
+    boxes: 2
+    startFruits: 5
+    hard: 0
+  - moves: 39
+    orders: 5
+    boxes: 3
+    startFruits: 5
+    hard: 0
+  - moves: 39
+    orders: 5
+    boxes: 3
+    startFruits: 5
+    hard: 0
+  - moves: 38
+    orders: 5
+    boxes: 3
+    startFruits: 5
+    hard: 0
+  - moves: 38
+    orders: 5
+    boxes: 3
+    startFruits: 5
+    hard: 0
+  - moves: 34
+    orders: 5
+    boxes: 3
+    startFruits: 6
+    hard: 0
+  - moves: 33
+    orders: 5
+    boxes: 3
+    startFruits: 6
+    hard: 0
+  - moves: 33
+    orders: 5
+    boxes: 4
+    startFruits: 6
+    hard: 0
+  - moves: 33
+    orders: 5
+    boxes: 4
+    startFruits: 6
+    hard: 0
+  - moves: 30
+    orders: 5
+    boxes: 4
+    startFruits: 6
+    hard: 1
+  - moves: 33
+    orders: 5
+    boxes: 4
+    startFruits: 6
+    hard: 0
+  - moves: 32
+    orders: 5
+    boxes: 4
+    startFruits: 6
+    hard: 0
+  - moves: 32
+    orders: 5
+    boxes: 4
+    startFruits: 6
+    hard: 0
+  - moves: 31
+    orders: 5
+    boxes: 5
+    startFruits: 6
+    hard: 0
+  - moves: 31
+    orders: 5
+    boxes: 5
+    startFruits: 6
+    hard: 0
+  - moves: 37
+    orders: 6
+    boxes: 5
+    startFruits: 6
+    hard: 0
+  - moves: 37
+    orders: 6
+    boxes: 5
+    startFruits: 6
+    hard: 0
+  - moves: 37
+    orders: 6
+    boxes: 5
+    startFruits: 6
+    hard: 0
+  - moves: 37
+    orders: 6
+    boxes: 5
+    startFruits: 6
+    hard: 0
+  - moves: 33
+    orders: 6
+    boxes: 6
+    startFruits: 6
+    hard: 1
+  - moves: 43
+    orders: 6
+    boxes: 6
+    startFruits: 6
+    hard: 0
+  - moves: 43
+    orders: 6
+    boxes: 6
+    startFruits: 6
+    hard: 0
+  - moves: 43
+    orders: 6
+    boxes: 6
+    startFruits: 6
+    hard: 0
+  - moves: 42
+    orders: 6
+    boxes: 6
+    startFruits: 6
+    hard: 0
+  - moves: 42
+    orders: 6
+    boxes: 6
+    startFruits: 6
+    hard: 0
+  - moves: 31
+    orders: 6
+    boxes: 7
+    startFruits: 7
+    hard: 0
+  - moves: 32
+    orders: 6
+    boxes: 7
+    startFruits: 7
+    hard: 0
+  - moves: 31
+    orders: 6
+    boxes: 7
+    startFruits: 7
+    hard: 0
+  - moves: 31
+    orders: 6
+    boxes: 7
+    startFruits: 7
+    hard: 0
+  - moves: 29
+    orders: 6
+    boxes: 7
+    startFruits: 7
+    hard: 1
+  - moves: 31
+    orders: 6
+    boxes: 7
+    startFruits: 7
+    hard: 0
+  - moves: 30
+    orders: 6
+    boxes: 8
+    startFruits: 7
+    hard: 0
+  - moves: 28
+    orders: 6
+    boxes: 8
+    startFruits: 7
+    hard: 0
+  - moves: 28
+    orders: 6
+    boxes: 8
+    startFruits: 7
+    hard: 0
+  - moves: 28
+    orders: 6
+    boxes: 8
+    startFruits: 7
+    hard: 0
+  - moves: 27
+    orders: 6
+    boxes: 8
+    startFruits: 7
+    hard: 0
+  - moves: 28
+    orders: 6
+    boxes: 8
+    startFruits: 7
+    hard: 0
+  - moves: 27
+    orders: 6
+    boxes: 9
+    startFruits: 7
+    hard: 0
+  - moves: 26
+    orders: 6
+    boxes: 9
+    startFruits: 7
+    hard: 0
+  - moves: 23
+    orders: 6
+    boxes: 9
+    startFruits: 7
+    hard: 1
+  - moves: 26
+    orders: 6
+    boxes: 9
+    startFruits: 7
+    hard: 0
+  - moves: 26
+    orders: 6
+    boxes: 9
+    startFruits: 7
+    hard: 0
+  - moves: 25
+    orders: 6
+    boxes: 9
+    startFruits: 7
+    hard: 0
+  - moves: 25
+    orders: 6
+    boxes: 10
+    startFruits: 7
+    hard: 0
+  - moves: 25
+    orders: 6
+    boxes: 10
+    startFruits: 7
+    hard: 0
+  - moves: 32
+    orders: 6
+    boxes: 10
+    startFruits: 7
+    hard: 0
+  - moves: 32
+    orders: 6
+    boxes: 10
+    startFruits: 7
+    hard: 0
+  - moves: 32
+    orders: 6
+    boxes: 10
+    startFruits: 7
+    hard: 0
+  - moves: 31
+    orders: 6
+    boxes: 10
+    startFruits: 7
+    hard: 0
+  - moves: 28
+    orders: 6
+    boxes: 10
+    startFruits: 7
+    hard: 1

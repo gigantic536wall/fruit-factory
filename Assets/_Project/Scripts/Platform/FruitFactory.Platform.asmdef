@@ -1,0 +1,14 @@
+{
+    "name": "FruitFactory.Platform",
+    "rootNamespace": "FruitFactory.Platform",
+    "references": ["FruitFactory.Core"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

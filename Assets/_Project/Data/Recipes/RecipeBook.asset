@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad619d32d5a1acb4ebcc79277dab5ec5, type: 3}
+  m_Name: RecipeBook
+  m_EditorClassIdentifier: FruitFactory.Gameplay::FruitFactory.Gameplay.Data.RecipeBookData
+  recipes:
+  - {fileID: 11400000, guid: 492dd1af6bd50a44cb6e954200a7353a, type: 2}
+  - {fileID: 11400000, guid: 44e1aa39556a8874083e7644eb827db8, type: 2}
+  - {fileID: 11400000, guid: 9496e22e81a3f6d459fb8b0b307e816d, type: 2}
+  - {fileID: 11400000, guid: f5c7f42a0911ba540915bf9bb60deb71, type: 2}
+  - {fileID: 11400000, guid: 28748c8e98dd53f4cafe31a7cb53e39e, type: 2}
+  - {fileID: 11400000, guid: aab02ff74c5688144816f2ddebe4db27, type: 2}

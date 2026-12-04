@@ -1,0 +1,14 @@
+{
+    "name": "FruitFactory.Editor",
+    "rootNamespace": "FruitFactory.Editor",
+    "references": ["FruitFactory.Core", "FruitFactory.Gameplay", "FruitFactory.UI", "FruitFactory.Platform", "FruitFactory.App", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Universal.2D.Runtime"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
