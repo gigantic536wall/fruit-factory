@@ -85,9 +85,9 @@ Yandex Games SDK through PluginYG2
 
 ## Running the project
 
-1. Open the folder in Unity 6000.6 (Unity Hub, Add project from disk).
-2. Open `Assets/_Project/Scenes/Main.unity` and press Play. The platform is simulated in the editor.
-3. Build for the web with `Tools > Build WebGL (Release)`. The result is written to `Builds/WebGL-Release`.
+Open the folder in Unity 6000.6 (Unity Hub, Add project from disk), open `Assets/_Project/Scenes/Main.unity` and press
+Play. The platform is simulated in the editor, so ads and saves work without the Yandex SDK. To build for the web,
+use `Tools > Build WebGL (Release)`; the result is written to `Builds/WebGL-Release`.
 
 ## Credits
 
